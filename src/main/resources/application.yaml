@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: forgepay
+
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5435/forgepay}
+    username: ${DB_USERNAME:forgepay}
+    password: ${DB_PASSWORD:forgepay_dev}
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+
+  liquibase:
+    change-log: classpath:db/changelog/db.changelog-master.yaml
